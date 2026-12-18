@@ -142,21 +142,12 @@ export function Footer() {
             </p>
           </div>
 
-          {/* 栏4：版权 & 备案 */}
+          {/* 栏4：版权 */}
           <div>
             <h5 style={h5Style}><LangText zh="版权信息" en="Legal" /></h5>
             <p style={{ fontSize: 13, fontFamily: "'Noto Sans SC', sans-serif", color: 'var(--ink-soft)', lineHeight: 1.7, margin: '0 0 16px' }}>
               <LangText zh="© 2026 东莞市怡途五金机械有限公司" en="© 2026 YITU Hardware Co., Ltd." />
             </p>
-            <a
-              href="https://beian.miit.gov.cn/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="foot-beian"
-              style={{ display: 'block', fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: '0.08em', color: 'var(--ink-mute)', textDecoration: 'none', marginBottom: 8, transition: 'color .3s' }}
-            >
-              粤ICP备2026062048号
-            </a>
             <p style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 10, letterSpacing: '0.32em', color: 'var(--ink-mute)', margin: '20px 0 0' }}>
               <LangText zh="中国 · 广东 · 东莞" en="DONGGUAN · GUANGDONG · CHINA" />
             </p>
@@ -174,7 +165,6 @@ export function Footer() {
 
       <style>{`
         .foot-link:hover { color: var(--ink) !important; }
-        .foot-beian:hover { color: var(--ink-soft) !important; }
         @media (max-width:1200px) { .footer-tagline { font-size: clamp(32px, 4.5vw, 60px) !important; } }
         @media (max-width:768px) {
           .footer-tagline { font-size: 16px !important; white-space: normal !important; line-height: 1.4 !important; text-align: center !important; }
